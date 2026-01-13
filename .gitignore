@@ -1,0 +1,34 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Production
+dist
+build
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Testing
+coverage
+.nyc_output
+
+# IDE / Editor
+.idea
+.vscode
+*.swp
+*.swo
+.DS_Store
+
+# ElizaOS
+.eliza
+db.sqlite
+*.sqlite
